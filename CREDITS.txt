@@ -1,17 +1,34 @@
 GHORZA uses these works by other people.
 
-Car models "Vendetta" and "Archangel GT": adapted from "Ferrari 458 Italia" by vicent091036
+Car models "Vendetta" and "Archangel V10": adapted from "Ferrari 458 Italia" by vicent091036
 (https://sketchfab.com/models/57bf6cc56931426e87494f554df1dab6).
 Licence: Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/).
 Changes: badges and lettering removed, repainted, compressed, wheels and steering made to move, driver's
-hands added. Archangel GT also has a widened body, longer nose, wing, splitter, skirts and different wheels.
+hands added. Archangel V10 also has a widened body, longer nose, wing, splitter, skirts and different wheels.
 This game is not connected with, or endorsed by, Ferrari.
 Car model "Basilisk RS": made by the owner of this game with Astra, then finished for the game: crest, lettering
 and number plate removed, our own fitted, wheels made round and set on their axles, a cabin added, compressed.
 Not connected with, or endorsed by, any car maker.
-Car models "Hellion R4", "Kaiju R6", "Warhound", "Leviathan", "Whiplash 6S" and "Kingpin V8", the traffic, the city
-and the drawing of the helper Dom: made for this game.
+Car models adapted from works by these artists, each under Creative Commons Attribution 4.0
+(https://creativecommons.org/licenses/by/4.0/). Changes to all of them: badges and lettering removed, repainted,
+reduced for the web, wheels, steering, lights and a driver's cabin made to work. Neither the artists nor any car
+maker is connected with this game or has endorsed it.
+  "Hellion R4": from "Honda Civic Type R -98 (Free Asset)" by tiedtke, after the Widebody Honda Civic Type R by @Louweee___
+    https://sketchfab.com/3d-models/honda-civic-type-r-98-free-asset-b9604dd71c6546ec842702682019492a
+  "Warhound": from "Dodge Challenger SRT Hellcat 2015" by preslav.petkov0606
+    https://sketchfab.com/3d-models/dodge-challenger-srt-hellcat-2015-94208b77d32a4934afd88f52615fd4b8
+  "Kaiju R6": from "Nissan Skyline R34 GT-R" by Lexyc16
+    https://sketchfab.com/3d-models/nissan-skyline-r34-gt-r-ff8fb2251dfa4bb9979e7022c5a6666c
+  "Whiplash 6S": from "FREE 1975 Porsche 911 (930) Turbo" by Lionsharp Studios
+    https://sketchfab.com/3d-models/free-1975-porsche-911-930-turbo-8568d9d14a994b9cae59499f0dbed21e
+  "Imperator V12": from "Lamborghini Countach 1985" by Denko
+    https://sketchfab.com/3d-models/lamborghini-countach-1985-free-download-999a8229d4ef43db9003377be41732b9
+  "Maelstrom R2": from "Mazda RX-7" by wallon
+    https://sketchfab.com/3d-models/mazda-rx-7-45cb02e634ed477a9a04bb19813443f2
+Car models "Leviathan" and "Kingpin V8", the traffic, the city and the drawing of the helper Dom: made for this game.
 
 Asphalt and rock surfaces: Poly Haven (https://polyhaven.com), CC0.
 Typeface: Montserrat, SIL Open Font License 1.1.
 Libraries: three.js (MIT), Rapier (Apache-2.0).
+
+A few of Dom's lines about family are short quotes from the Fast & Furious films (Universal Pictures). GHORZA has no connection to those films or the people who made them.
