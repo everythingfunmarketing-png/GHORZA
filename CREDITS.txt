@@ -1,0 +1,17 @@
+GHORZA uses these works by other people.
+
+Car models "Vendetta" and "Archangel GT": adapted from "Ferrari 458 Italia" by vicent091036
+(https://sketchfab.com/models/57bf6cc56931426e87494f554df1dab6).
+Licence: Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Changes: badges and lettering removed, repainted, compressed, wheels and steering made to move, driver's
+hands added. Archangel GT also has a widened body, longer nose, wing, splitter, skirts and different wheels.
+This game is not connected with, or endorsed by, Ferrari.
+Car model "Basilisk RS": made by the owner of this game with Astra, then finished for the game: crest, lettering
+and number plate removed, our own fitted, wheels made round and set on their axles, a cabin added, compressed.
+Not connected with, or endorsed by, any car maker.
+Car models "Hellion R4", "Kaiju R6", "Warhound", "Leviathan", "Whiplash 6S" and "Kingpin V8", the traffic, the city
+and the drawing of the helper Dom: made for this game.
+
+Asphalt and rock surfaces: Poly Haven (https://polyhaven.com), CC0.
+Typeface: Montserrat, SIL Open Font License 1.1.
+Libraries: three.js (MIT), Rapier (Apache-2.0).
