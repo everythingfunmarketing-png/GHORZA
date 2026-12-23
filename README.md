@@ -2,7 +2,7 @@
 
 A highway driving game for the browser. Weave through traffic above the clouds, bank the money before you crash, and build the car you want.
 
-**Play:** https://everythingfunmarketing-png.github.io/GHORZA/
+**Play:** https://weaveunblocked.com/
 
 Best on a computer with a recent Chrome, Edge, Safari or Firefox. Keyboard or gamepad. Progress is kept in your browser.
 
