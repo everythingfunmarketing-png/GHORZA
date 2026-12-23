@@ -1,34 +1,141 @@
-GHORZA uses these works by other people.
+GHORZA uses these works by other people. No artist, car company or film studio named here is connected with this game or has endorsed it.
 
-Car models "Vendetta" and "Archangel V10": adapted from "Ferrari 458 Italia" by vicent091036
-(https://sketchfab.com/models/57bf6cc56931426e87494f554df1dab6).
-Licence: Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/).
-Changes: badges and lettering removed, repainted, compressed, wheels and steering made to move, driver's
-hands added. Archangel V10 also has a widened body, longer nose, wing, splitter, skirts and different wheels.
-This game is not connected with, or endorsed by, Ferrari.
-Car model "Basilisk RS": made by the owner of this game with Astra, then finished for the game: crest, lettering
-and number plate removed, our own fitted, wheels made round and set on their axles, a cabin added, compressed.
-Not connected with, or endorsed by, any car maker.
-Car models adapted from works by these artists, each under Creative Commons Attribution 4.0
-(https://creativecommons.org/licenses/by/4.0/). Changes to all of them: badges and lettering removed, repainted,
-reduced for the web, wheels, steering, lights and a driver's cabin made to work. Neither the artists nor any car
-maker is connected with this game or has endorsed it.
-  "Hellion R4": from "Honda Civic Type R -98 (Free Asset)" by tiedtke, after the Widebody Honda Civic Type R by @Louweee___
-    https://sketchfab.com/3d-models/honda-civic-type-r-98-free-asset-b9604dd71c6546ec842702682019492a
-  "Warhound": from "Dodge Challenger SRT Hellcat 2015" by preslav.petkov0606
-    https://sketchfab.com/3d-models/dodge-challenger-srt-hellcat-2015-94208b77d32a4934afd88f52615fd4b8
-  "Kaiju R6": from "Nissan Skyline R34 GT-R" by Lexyc16
-    https://sketchfab.com/3d-models/nissan-skyline-r34-gt-r-ff8fb2251dfa4bb9979e7022c5a6666c
-  "Whiplash 6S": from "FREE 1975 Porsche 911 (930) Turbo" by Lionsharp Studios
-    https://sketchfab.com/3d-models/free-1975-porsche-911-930-turbo-8568d9d14a994b9cae59499f0dbed21e
-  "Imperator V12": from "Lamborghini Countach 1985" by Denko
-    https://sketchfab.com/3d-models/lamborghini-countach-1985-free-download-999a8229d4ef43db9003377be41732b9
-  "Maelstrom R2": from "Mazda RX-7" by wallon
-    https://sketchfab.com/3d-models/mazda-rx-7-45cb02e634ed477a9a04bb19813443f2
-Car models "Leviathan" and "Kingpin V8", the traffic, the city and the drawing of the helper Dom: made for this game.
+Hellion R4
+  “Honda Civic Type R -98 (Free Asset)” by tiedtke, after the Widebody Honda Civic Type R by @Louweee___. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/b9604dd71c6546ec842702682019492a
 
-Asphalt and rock surfaces: Poly Haven (https://polyhaven.com), CC0.
-Typeface: Montserrat, SIL Open Font License 1.1.
-Libraries: three.js (MIT), Rapier (Apache-2.0).
+Firecracker 3
+  “Austin Mini - Mini Cooper - 1968” by MMC Works. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/34651008e7074c03ab3aa7e1795dbd00
 
-A few of Dom's lines about family are short quotes from the Fast & Furious films (Universal Pictures). GHORZA has no connection to those films or the people who made them.
+Kaiju R6
+  “Nissan Skyline R34 GT-R” by Lexyc16. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/ff8fb2251dfa4bb9979e7022c5a6666c
+
+Ragnarok B4
+  “Subaru Impreza WRX 1996” by MAC ULT ARTS. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/0f780b0178e94ab294be62e5bd2fc07e
+
+Warhound
+  “Dodge Challenger SRT Hellcat 2015” by preslav.petkov0606. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/94208b77d32a4934afd88f52615fd4b8
+
+Maelstrom R2
+  “Mazda RX-7” by wallon. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/45cb02e634ed477a9a04bb19813443f2
+
+Vendetta
+  “Ferrari 458 Italia” by vicent091036. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/57bf6cc56931426e87494f554df1dab6
+
+Imperator V12
+  “Lamborghini Countach 1985 | Free download” by Denko. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/999a8229d4ef43db9003377be41732b9
+
+Mastodon V8S
+  “Dodge Ram 2500” by VanuaG. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/b4259af6d85d472b8fde9517bcd38154
+
+Leviathan
+  “Jeep Wrangler 3D Model” by Suyog modak. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/531f120594d946be8cd9d87b5095f856
+
+Berserker 5T
+  “Audi Quattro S1” by TonyWony. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/402697365eaa41a68a543b71d0e0bfa8
+
+Whiplash 6S
+  “FREE 1975 Porsche 911 (930) Turbo” by Lionsharp Studios. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/8568d9d14a994b9cae59499f0dbed21e
+
+Poltergeist E
+  “Tesla Roadster 2020” by metarex.4d. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/1fbf29e297bd4a17ac39a00a378441d8
+
+Kingpin V8
+  “Mercedes-Benz Maybach 2022” by Mpgs.studio3DModels. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/979f37a878f04b2a8d888b62ea6027e9
+
+Singularity W16
+  “Koenigsegg One Pro” by Allay Design. CC BY 4.0, changed by us. For personal, non-commercial use only, says its maker.
+  https://sketchfab.com/models/26d50f742f3241f5a36081d93205c764
+
+Archangel V10
+  “Lamborghini Huracan” by GiancarloBarduzzi. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/1bac1cb54e7c44dc8703d648c9dd9960
+
+Traffic: saloon
+  “Generic Sedan Car” by MMC Works. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/58c33766470d46e7b2aed542650494e5
+
+Traffic: little city car
+  “Fiat 500” by Invictus.Art.00. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/60f3c33c126a49c28b1d1adb60008a58
+
+Traffic: small suv
+  “MMC Generic Small SUV Car” by MMC Works. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/5db696c6ed5d4bdc87905c1040fa072a
+
+Traffic: coupe
+  “Generic Sport Coupé Car” by MMC Works. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/820a13c4831c41959ce75e6c2014e882
+
+Traffic: pickup
+  “1976 F150 Long Wheel Base” by DJackson362. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/05f5971eb1c0478d943ef07dbe54ffc8
+
+Traffic: delivery van
+  “European Delivery Van” by Evan Hiltz. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/0b2f1ad95a79419f9a092420024d329c
+
+Traffic: bus
+  “Generic Town Bus” by own.guest. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/14fe03d792914d51b6c6250b393c44fd
+
+Traffic: old cruiser
+  “Oldsmobile Cutlass Supreme Sedan '71” by Barbo. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/78f76d386a4341b0b71745bdc50fd5ab
+
+Traffic: taxi
+  “2001 Crown Victoria Taxi Game Prop” by 8sianDude. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/2429a825ff1646568e8e6e1453f9c501
+
+Patrol cars
+  “Police car” by SpatialNeglect. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/9166b13b6ae341f4bfc093edb71d74f4
+
+Seats in the Civic
+  “Recaro Speed Seat” by Sukimoto. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/aee04f6cc4304e689559e121f87b24f6
+
+Steering wheel in the Civic
+  “Momo Steering Wheel” by st.Angelo. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/64fbcccf077e49a298679d6119508682
+
+What we changed
+  Badges, plates and lettering are gone. Repainted, reduced for the web, and given working wheels, lights, a cabin and a driver.
+
+CC BY 4.0
+  Creative Commons Attribution 4.0 International
+  https://creativecommons.org/licenses/by/4.0
+
+Basilisk RS
+  Made by the owner of this game with Astra, finished by us
+
+Our own work
+  the city, Dom, the logo
+
+Some of Dom’s family lines
+  Short quotes from the Fast & Furious films, Universal Pictures. We have no connection to them
+
+Road and rock photographs
+  Poly Haven, CC0
+
+Tyre recordings
+  Real tyres, cut and evened out by us. Chrysler LHS tire squeals and Nissan Maxima burnout by Tom Haigh (audible-edge), Tires on Gravel Road 2 by OBXJohn, all from freesound.org. Screeching Tires by Dorian Clair and Tire squeal by Joseph Sardin, from bigsoundbank.com. Tire Squeals from the USC Cinema and Sunset Editorial collection, archive.org. Skid sound by Kenney, kenney.nl. All CC0
+
+Typeface
+  Montserrat, by The Montserrat Project Authors. SIL Open Font License 1.1
+
+Software
+  three.js and meshoptimizer (MIT), Rapier (Apache 2.0). The full licences are in LICENSES.txt, next to the game

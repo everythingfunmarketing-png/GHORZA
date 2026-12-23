@@ -4,4 +4,4 @@ You may play the game at its official address. You may not copy, change, republi
 code, design, writing, sounds or artwork, in whole or in part, without written permission from the owner.
 
 This does not cover work made by other people that the game uses. The car models, textures, typeface and
-libraries listed in CREDITS.txt stay under the licences named there, and those licences are what applies to them.
+libraries listed in CREDITS.txt and LICENSES.txt stay under the licences named there, and those licences are what applies to them.
