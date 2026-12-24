@@ -172,10 +172,6 @@ Seats in the Civic
   “Recaro Speed Seat” by Sukimoto. CC BY 4.0, changed by us.
   https://sketchfab.com/models/aee04f6cc4304e689559e121f87b24f6
 
-Steering wheel in the Civic
-  “Momo Steering Wheel” by st.Angelo. CC BY 4.0, changed by us.
-  https://sketchfab.com/models/64fbcccf077e49a298679d6119508682
-
 What we changed
   Badges, plates and lettering are gone. Repainted, reduced for the web, and given working wheels, lights, a cabin and a driver.
 
