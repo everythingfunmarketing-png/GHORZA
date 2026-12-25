@@ -188,6 +188,62 @@ Seats in the Civic
   “Recaro Speed Seat” by Sukimoto. CC BY 4.0, changed by us.
   https://sketchfab.com/models/aee04f6cc4304e689559e121f87b24f6
 
+Rims: deep dish
+  “Rotiform PNT” by jonver87. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/cee8b459137249e5bcfa8289d5c2759c
+
+Rims: mesh
+  “Work VS-XX car rim” by LynxCG. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/cd28ccf9dc7f4241806ec33525e3cf7e
+
+Rims: five spokes
+  “Vossen GNS-1” by jonver87. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/7e9cf35d7dfd4ab083febc646a19746a
+
+Rims: fork
+  “Vossen HF-5” by youssefhf. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/20b81cd176f54610a8c53dd1fcb70f3b
+
+Rims: turbine
+  “Forgiato Multato” by jonver87. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/f585ff6fdc094e8bb7aa49cb04fed023
+
+Rims: twin spokes
+  “Vossen VFS4” by jonver87. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/2a078ce1d2b3463cab9bc3179432bf1c
+
+Rims: lace
+  “Work VS-XV” by gunis.david. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/e8533cc21f764f78839151d03a8215f3
+
+Rims: six spokes
+  “Rotiform SIX” by jonver87. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/35d0043f1c774ddfaa7c3983eb3bc8c0
+
+Rims: rally
+  “Rotiform OZR” by jonver87. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/72e5ee8f6e6b46799c00f732f414d41f
+
+Rims: fan disc
+  “Rotiform CCV” by jonver87. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/827bfe4138d447c28888c6c22a47609b
+
+Rims: off-road
+  “Rotiform KB1” by jonver87. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/c6c9212941fd4a3182566141ea2caa10
+
+Rims: centre lock
+  “Rotiform LHR” by jonver87. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/89a4f55b4d164153863a8f1350aa7786
+
+Rims: split spokes
+  “Vossen VPS 315T” by jonver87. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/9479e07055a14102ae8efb3b8658f9da
+
+Rims: blades
+  “Vossen VFS2” by jonver87. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/671ea5f9079e4826a484e797f0b267b6
+
 What we changed
   Badges, plates and lettering are gone. Repainted, reduced for the web, and given working wheels, lights, a cabin and a driver.
 
@@ -197,6 +253,9 @@ CC BY 4.0
 
 Basilisk RS
   Made by the owner of this game with Astra, finished by us
+
+Golf car
+  Made for GHORZA
 
 Our own work
   the city, Dom, the logo
