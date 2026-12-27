@@ -48,6 +48,10 @@ Marshal V8
   “Mercedes C63-AMG (Rigged)” by TIG. CC BY 4.0, changed by us.
   https://sketchfab.com/models/5e292e7859c8460280f7426caf45cbb3
 
+Oni V6T
+  “Nissan GT-R 2008” by PolyTigr (TGRRRR). CC BY 4.0, changed by us.
+  https://sketchfab.com/models/c8cd27c3c8cf4e2d86da031f1e98f8c8
+
 Tyrant V8
   “Mercedes-Benz AMG GT 2016” by 3D Cars Studio (3DC_STUDIO). CC BY 4.0, changed by us.
   https://sketchfab.com/models/323167df949a45939d955430cce75d4f
