@@ -48,6 +48,10 @@ Marshal V8
   “Mercedes C63-AMG (Rigged)” by TIG. CC BY 4.0, changed by us.
   https://sketchfab.com/models/5e292e7859c8460280f7426caf45cbb3
 
+Tyrant V8
+  “Mercedes-Benz AMG GT 2016” by 3D Cars Studio (3DC_STUDIO). CC BY 4.0, changed by us.
+  https://sketchfab.com/models/323167df949a45939d955430cce75d4f
+
 Imperator V12
   “Lamborghini Countach 1985 | Free download” by Denko. CC BY 4.0, changed by us.
   https://sketchfab.com/models/999a8229d4ef43db9003377be41732b9
@@ -151,6 +155,14 @@ Cabin of the Kingpin V8
 Cabin of the Bigwig V8
   “Mercedes Benz Maybach S‑Class 2022” by ebayotorijano. CC BY 4.0, changed by us.
   https://sketchfab.com/models/0136f984222c4f83b3b913cef8258a81
+
+Cabin of the Tyrant V8
+  “Mercedes Benz GT Coupe AMG” by SINNIK. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/8aa8a57a42c242b7b54d6ff675ee474c
+
+Steering wheel of the Tyrant V8
+  “Mercedes C63-AMG (Rigged)” by TIG (sunflowerkesu). CC BY 4.0, changed by us.
+  https://sketchfab.com/models/5e292e7859c8460280f7426caf45cbb3
 
 Cabin of the Poltergeist E
   “Tesla-Roadster” by Dharm1412. CC BY 4.0, changed by us.
