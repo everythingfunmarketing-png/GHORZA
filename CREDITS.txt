@@ -48,6 +48,10 @@ Marshal V8
   “Mercedes C63-AMG (Rigged)” by TIG. CC BY 4.0, changed by us.
   https://sketchfab.com/models/5e292e7859c8460280f7426caf45cbb3
 
+Overlord V8S
+  “Mercedes E Class W212” by better_peter (Peter_D). CC BY 4.0, changed by us.
+  https://sketchfab.com/models/119c5e10733142b197aa53b86f6aeb04
+
 Oni V6T
   “Nissan GT-R 2008” by PolyTigr (TGRRRR). CC BY 4.0, changed by us.
   https://sketchfab.com/models/c8cd27c3c8cf4e2d86da031f1e98f8c8
