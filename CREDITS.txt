@@ -20,13 +20,13 @@ Ragnarok B4
   “Subaru Impreza WRX 1996” by MAC ULT ARTS. CC BY 4.0, changed by us.
   https://sketchfab.com/models/0f780b0178e94ab294be62e5bd2fc07e
 
+Jackal 6T
+  “BMW M4 F82” by 3D Cars Studio. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/5d392c37794441d19c65fb1a5acbb19e
+
 Direwolf 6T
   “BMW M4 G82 Coupe ( Free + High-Detail )” by SLBofficial. CC BY 4.0, changed by us.
   https://sketchfab.com/models/8704e302e4214c849bc607edb294be8a
-
-Jackal 6T
-  “Bmw M4 F82” by 3D Cars Studio (3DC_STUDIO). CC BY 4.0, changed by us.
-  https://sketchfab.com/models/5d392c37794441d19c65fb1a5acbb19e
 
 Warhound
   “Dodge Challenger SRT Hellcat 2015” by preslav.petkov0606. CC BY 4.0, changed by us.
@@ -40,6 +40,10 @@ Maelstrom R2
   “Mazda RX-7” by wallon. CC BY 4.0, changed by us.
   https://sketchfab.com/models/45cb02e634ed477a9a04bb19813443f2
 
+Oni V6T
+  “Nissan GT-R 2008” by PolyTigr (TGRRRR). CC BY 4.0, changed by us.
+  https://sketchfab.com/models/c8cd27c3c8cf4e2d86da031f1e98f8c8
+
 Vendetta
   “Ferrari 458 Italia” by vicent091036. CC BY 4.0, changed by us.
   https://sketchfab.com/models/57bf6cc56931426e87494f554df1dab6
@@ -48,21 +52,17 @@ Marshal V8
   “Mercedes C63-AMG (Rigged)” by TIG. CC BY 4.0, changed by us.
   https://sketchfab.com/models/5e292e7859c8460280f7426caf45cbb3
 
-Overlord V8S
-  “Mercedes E Class W212” by better_peter (Peter_D). CC BY 4.0, changed by us.
-  https://sketchfab.com/models/119c5e10733142b197aa53b86f6aeb04
-
-Oni V6T
-  “Nissan GT-R 2008” by PolyTigr (TGRRRR). CC BY 4.0, changed by us.
-  https://sketchfab.com/models/c8cd27c3c8cf4e2d86da031f1e98f8c8
-
 Tyrant V8
-  “Mercedes-Benz AMG GT 2016” by 3D Cars Studio (3DC_STUDIO). CC BY 4.0, changed by us.
+  “Mercedes-Benz AMG GT 2016” by 3D Cars Studio. CC BY 4.0, changed by us.
   https://sketchfab.com/models/323167df949a45939d955430cce75d4f
 
 Imperator V12
   “Lamborghini Countach 1985 | Free download” by Denko. CC BY 4.0, changed by us.
   https://sketchfab.com/models/999a8229d4ef43db9003377be41732b9
+
+Overlord V8S
+  “Mercedes E W212” by better_peter. CC BY 4.0, changed by us.
+  https://sketchfab.com/models/119c5e10733142b197aa53b86f6aeb04
 
 Mastodon V8S
   “Dodge Ram 2500” by VanuaG. CC BY 4.0, changed by us.
@@ -71,10 +71,6 @@ Mastodon V8S
 Leviathan
   “Jeep Wrangler 3D Model” by Suyog modak. CC BY 4.0, changed by us.
   https://sketchfab.com/models/531f120594d946be8cd9d87b5095f856
-
-Collector 15L
-  “Kenworth T 800” by liebherr996litronic. CC BY 4.0, changed by us.
-  https://sketchfab.com/models/5216fffb7dee428c8c61b7b0e19d1a4d
 
 Cyclone 6T
   “Porsche 911 with interior” by n.brizitskaya. CC BY 4.0, changed by us.
@@ -91,6 +87,10 @@ Whiplash 6S
 Poltergeist E
   “Tesla Roadster 2020” by metarex.4d. CC BY 4.0, changed by us.
   https://sketchfab.com/models/1fbf29e297bd4a17ac39a00a378441d8
+
+Collector 15L
+  “Kenworth T 800” by liebherr996litronic. CC BY 4.0, changed by us. The wrecker behind the cab, the wheels and the cabin are our own.
+  https://sketchfab.com/models/5216fffb7dee428c8c61b7b0e19d1a4d
 
 Kingpin V8
   “Mercedes-Benz Maybach 2022” by Mpgs.studio3DModels. CC BY 4.0, changed by us.
@@ -169,7 +169,7 @@ Cabin of the Tyrant V8
   https://sketchfab.com/models/8aa8a57a42c242b7b54d6ff675ee474c
 
 Steering wheel of the Tyrant V8
-  “Mercedes C63-AMG (Rigged)” by TIG (sunflowerkesu). CC BY 4.0, changed by us.
+  “Mercedes C63-AMG (Rigged)” by TIG. CC BY 4.0, changed by us.
   https://sketchfab.com/models/5e292e7859c8460280f7426caf45cbb3
 
 Cabin of the Poltergeist E
@@ -183,10 +183,6 @@ Cabin of the Basilisk RS
 Cabin of the Kaiju R6
   “GTR-r34” by ARjun.JS. CC BY 4.0, changed by us.
   https://sketchfab.com/models/f040d64eefbb41fc9766aef2fd1f0f0a
-
-Cabin of the Mastodon V8S
-  “American pickup truck” by local.yany. CC BY 4.0, changed by us.
-  https://sketchfab.com/models/2a3afc6780614a819fb575fee959b3ab
 
 Cabin of the Warhound
   “Dodge CHALLENGER” by mrgesy. CC BY 4.0, changed by us.
@@ -207,10 +203,6 @@ Seats of the Berserker 5T
 Cabin of the Leviathan
   “Jeep wrangler 1997 Reworked” by moco80. CC BY 4.0, changed by us.
   https://sketchfab.com/models/00e6dba30cdd47eeb37a5a0a4d79d084
-
-Cabin of the Ragnarok B4
-  “JDM style Drift Car” by jeandiz. CC BY 4.0, changed by us.
-  https://sketchfab.com/models/67613c6c3f8941479fb38b2c3506d319
 
 Archangel V10 in the opening film
   “Lamborghini Huracan” by GiancarloBarduzzi. CC BY 4.0, changed by us.
