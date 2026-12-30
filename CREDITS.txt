@@ -16,6 +16,10 @@ Kaiju R6
   “Nissan Skyline” by soujagah. CC BY 4.0, changed by us.
   https://sketchfab.com/models/aeed89c97d8e4c95b115875064aaa1fd
 
+Revenant 6
+  “BMW M3 E46” by Lexyc16. CC BY-NC 4.0, for a game that earns no money, changed by us. the cabin is our own.
+  https://sketchfab.com/models/a067132c75f5456daa4f60c4001337d7
+
 Ragnarok B4
   “Subaru Impreza WRX 1996” by MAC ULT ARTS. CC BY 4.0, changed by us.
   https://sketchfab.com/models/0f780b0178e94ab294be62e5bd2fc07e
@@ -79,6 +83,10 @@ Mastodon V8S
 Vandal V12
   “Lamborghini Aventador SVJ SDC ( FREE )” by SDC PERFORMANCE. CC BY 4.0, changed by us. the cabin is our own.
   https://sketchfab.com/models/784e4656aca649cca55d6b18740a19b2
+
+Banshee V12
+  “Ferrari F12 2016 with INTERIOR” by ixumix.sds. CC BY 4.0, changed by us. the cabin is our own.
+  https://sketchfab.com/models/bd9649edf21548b08f4be834cf0b68b8
 
 Leviathan
   “Jeep Wrangler 3D Model” by Suyog modak. CC BY 4.0, changed by us.
@@ -290,6 +298,10 @@ What we changed
 CC BY 4.0
   Creative Commons Attribution 4.0 International
   https://creativecommons.org/licenses/by/4.0
+
+CC BY-NC 4.0
+  Creative Commons Attribution-NonCommercial 4.0 International
+  https://creativecommons.org/licenses/by-nc/4.0
 
 Basilisk RS
   Made by the owner of this game with Astra, finished by us
